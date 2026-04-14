@@ -1,0 +1,16 @@
+{
+  "name": "ad-dex-contracts",
+  "version": "1.0.0",
+  "description": "AD-DEX Layer-2 Contracts",
+  "main": "index.js",
+  "scripts": {
+    "test": "hardhat test"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "hardhat": "^2.22.2"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^5.0.2"
+  }
+}
